@@ -17,7 +17,7 @@
 <li>You can play without an account. The app does not ask for your name, email, phone number or precise location.</li>
 <li>Nicknames and avatars are picked from a list built into the app and kept only on your device. The app does not take any text you type.</li>
 <li>We do not run a server of our own that collects game records. Rankings and achievements are provided by Google Play Games (Android) or Apple Game Center (iOS).</li>
-<li>For rankings and achievements, the ads that keep the app free, and stability, the services in 2-2 handle identifiers, game records and device information. Combined with other data these may single out a user or a device, so we protect them under this policy.</li>
+<li>For rankings and achievements, the ads that keep the app free, usage statistics that help us improve the game, and stability, the services in 2-2 handle identifiers, game records and device information. Combined with other data these may single out a user or a device, so we protect them under this policy.</li>
 <li>The app tries to sign you in to Google Play Games (Android) or Game Center (iOS) when it starts. You can play without signing in; if you are signed in, your achievements and leaderboard scores are sent to that service.</li>
 </ul>
 <h2>2. What we handle and why</h2>
@@ -37,8 +37,10 @@
 <tr><td>(b) Play Games (Android)</td><td>Play Games profile (gamer name, avatar, player ID), whether you are signed in, achievements you have unlocked, leaderboard scores (stars collected, stages cleared, IQ), SDK analytics and diagnostics</td><td>Google LLC (Google Play Games Services)</td><td>Play Games sign-in, achievements and leaderboards; keeping the SDK stable and improving it</td></tr>
 <tr><td>(c) Game Center (iOS)</td><td>Game Center profile (nickname, player ID), whether you are signed in, achievements you have unlocked, leaderboard scores (stars collected, stages cleared, IQ)</td><td>Apple Inc. (Game Center)</td><td>Game Center sign-in, achievements and leaderboards</td></tr>
 <tr><td>(d) Engine diagnostics</td><td>A random identifier for each installation, device and app version information, engine diagnostics, IP address</td><td>Unity Technologies (Unity engine)</td><td>Checking the stability and compatibility of the game engine</td></tr>
+<tr><td>(e) Usage statistics (Android)</td><td>Random identifiers for each installation (app-instance ID, Firebase installation ID); play records such as stages started, cleared or left, time taken, stars and hints used; app launches, screens and time spent; device information (model, OS, language) and app version; approximate region derived from the IP address</td><td>Google LLC (Google Analytics for Firebase)</td><td>Analyzing how the game is used; improving it, for example its difficulty</td></tr>
 </tbody>
 </table>
+<p>(e) is not linked to your name, Play Games profile or advertising ID, and is not used for personalized ads. It applies from version 0.1.0 (7) and is not used in the iOS app.</p>
 <p>The leaderboard in the app shows the names, ranks and scores of other players as received from (b) or (c). We do not store them separately.</p>
 <p>Achievements and scores are sent only when you are signed in to (b) or (c), and include progress you made before signing in. Depending on that service's visibility settings, other players may see your name, profile image and scores. If you keep your game activity private in Play Games, you may not appear on public leaderboards.</p>
 <p><strong>About ads</strong></p>
@@ -62,6 +64,7 @@
 <tr><td>Play Games (b)</td><td>Until you delete it, or under Google's retention policy</td></tr>
 <tr><td>Game Center (c)</td><td>Under Apple's retention policy</td></tr>
 <tr><td>Engine diagnostics (d)</td><td>Under Unity's retention policy</td></tr>
+<tr><td>Usage statistics (e)</td><td>Individual records for up to 14 months from collection. Totals that identify no one may be kept longer</td></tr>
 <tr><td>Server records of earlier test versions (2-4)</td><td>Until those versions are no longer offered, or until you ask us to delete them</td></tr>
 </tbody>
 </table>
@@ -79,6 +82,7 @@
 <tr><td>Unity Technologies (https://unity.com/legal/privacy-policy)</td><td>United States and other countries with Unity data centers</td><td>2-2 (d), 2-4</td><td>Engine diagnostics (Unity may also use it for its own purposes); running the online features of earlier test versions (processor)</td><td>See 3</td></tr>
 <tr><td>Google LLC — AdMob (https://support.google.com/policies)</td><td>United States and other countries with Google data centers</td><td>2-2 (a)</td><td>Serving ads (Google may also use it for its own purposes)</td><td>Google's policy</td></tr>
 <tr><td>Google LLC — Google Play Games Services (https://support.google.com/policies)</td><td>United States and other countries with Google data centers</td><td>2-2 (b)</td><td>Providing Play Games sign-in, achievements and leaderboards (Google also uses it for its own purposes)</td><td>Google's policy</td></tr>
+<tr><td>Google LLC — Google Analytics for Firebase (https://policies.google.com/privacy)</td><td>United States and other countries with Google data centers</td><td>2-2 (e)</td><td>Analyzing usage statistics (processor)</td><td>See 3</td></tr>
 <tr><td>Apple Inc. — Game Center (https://www.apple.com/legal/privacy/)</td><td>United States and other countries with Apple data centers</td><td>2-2 (c)</td><td>Providing Game Center sign-in, achievements and leaderboards (Apple also uses it for its own purposes)</td><td>Apple's policy</td></tr>
 </tbody>
 </table>
@@ -89,11 +93,12 @@
 <li><strong>See or delete server records of earlier test versions</strong>: contact us. We do not hold your name or contact details, so please include what helps us find your records, such as the nickname and clear records shown in the app.</li>
 <li><strong>Delete Play Games data</strong>: delete it yourself in your Play Games profile (https://play.google.com/games/profile) or Google Account (https://myaccount.google.com). "Reset records" in the app does not delete achievements and scores already sent to Play Games.</li>
 <li><strong>Manage Game Center data</strong>: sign out or change who can see you in <strong>Settings → Game Center</strong> on your iOS device, and ask Apple (https://privacy.apple.com) to delete data.</li>
+<li><strong>Delete or stop usage statistics</strong>: uninstalling the app removes the per-installation identifier and stops collection. To have records already collected deleted, contact us. They hold no name or contact details, so we may ask for what we need to find them, such as the device model and the date of installation.</li>
 <li><strong>Opt out of personalized ads</strong>: see "About ads" in 2-2.</li>
 <li>A legal guardian or someone you authorize may act for you. We reply within 10 days of receiving a request.</li>
 </ul>
 <h2>7. Identifiers on your device</h2>
-<p>The app does not use web cookies. The SDKs in 2-2 may store or read identifiers on your device (advertising ID, Play Games or Game Center player ID, the per-installation identifier for engine diagnostics). You can delete or reset the Android advertising ID in device settings.</p>
+<p>The app does not use web cookies. The SDKs in 2-2 may store or read identifiers on your device (advertising ID, Play Games or Game Center player ID, the per-installation identifiers for engine diagnostics and usage statistics). You can delete or reset the Android advertising ID in device settings.</p>
 <h2>8. Security</h2>
 <ul>
 <li>Transfers use encrypted connections (TLS).</li>
